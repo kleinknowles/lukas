@@ -8,7 +8,7 @@ The website now includes a larger marketplace-style shopping experience:
 
 - Home page with department rails, deal rows, product quick view, and cart quantity controls
 - 50 original Klein Shoppers products across electronics, home, fashion, beauty, grocery, office, baby, sports, automotive, books, toys, garden, pets, appliances, and BUBU local goods
-- Extra pages: `deals.html`, `departments.html`, `sell.html`, `customer-service.html`, `account.html`, and `orders.html`
+- Extra pages: `deals.html`, `departments.html`, `sell.html`, `customer-service.html`, `account.html`, `orders.html`, and `videos.html`
 - PWA service worker cache updated for the new pages
 
 ## Android and iOS apps
@@ -33,20 +33,21 @@ flutter pub get
 flutter run
 ```
 
-Open `mobile_flutter/` in Visual Studio Code for Flutter development.
+Open `mobile_flutter/` in Visual Studio when working from your preferred IDE, or use the Flutter CLI commands above.
 
 ## Run locally
 
 ```bash
-python -m http.server 8000
+npm install
+npm start
 ```
 
-Open:
-
-```text
-http://127.0.0.1:8000/index.html
-```
+Open `http://localhost:5000/`.
 
 ## Install on a phone
 
 Host the folder on HTTPS, then open the site in a mobile browser and choose the browser's install or add-to-home-screen option. Localhost works for desktop testing, but real phones generally need an HTTPS-hosted URL.
+
+## Database setup
+
+Set the database variables in your local environment, then run `npm run db:migrate` to create or upgrade the MySQL schema. The migration is additive and repeatable; back up any existing production database first. Do not import the deprecated `Db.sql` file.
